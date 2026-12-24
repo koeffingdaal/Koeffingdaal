@@ -9,10 +9,14 @@ think like a real user and find where things break.
 
 ## 🛠 Skills
 
-![Skills](https://skillicons.dev/icons?i=js,nodejs,selenium,html,css,git,github)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,selenium,py,cs,dotnet,mysql,git,github&perline=5" alt="JavaScript, Node.js, Selenium, Python, C#, .NET, MySQL, Git, GitHub" />
+</p>
 
-**Testing:** Manual, Automation, Selenium WebDriver, Playwright, Mocha, Chai, Page Object Model
-**Also worked with:** SQL Server, MySQL, C#, ASP.NET, Python, REST APIs, JIRA, Bugzilla
+<p align="center">
+  <b>Testing:</b> Manual · Automation · Playwright · Mocha · Chai · POM<br>
+  <b>Tools:</b> SQL Server · REST APIs · JIRA · Bugzilla
+</p>
 
 ## 🚀 Featured Projects
 
