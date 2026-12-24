@@ -1,29 +1,33 @@
 # Hi, I'm Wasi Ul Islam Tasin 👋
 ### SQA & Test Automation | ERP / HRIS Background
 
-I test software and automate repetitive checks. I have 3.5+ years in
-implementation and operations roles, including enterprise ERP, HRIS
-and healthcare systems, so I understand how real users work and where
-things break.
+I test web applications and automate repetitive checks with JavaScript.
+My background in enterprise ERP, HRIS and healthcare systems helps me
+think like a real user and find where things break.
 
 📍 Dhaka, Bangladesh
 
 ## 🛠 Skills
-![Skills](https://skillicons.dev/icons?i=selenium,js,nodejs,py,cs,dotnet,mysql,git,github)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge)
 
-**Testing:** Manual, Automation, Page Object Model, Bugzilla
+![Skills](https://skillicons.dev/icons?i=js,nodejs,selenium,html,css,git,github)
+
+**Testing:** Manual, Automation, Selenium WebDriver, Playwright, Mocha, Chai, Page Object Model
+**Also worked with:** SQL Server, MySQL, C#, ASP.NET, Python, REST APIs, JIRA, Bugzilla
 
 ## 🚀 Featured Projects
+
 | Project | What it does | Tools |
 |---|---|---|
-| [Practice Form Tests](LINK) | Automated form testing | Playwright, JavaScript, POM |
-| [Login & Dynamic UI Tests](LINK) | UI checks with PASS/FAIL results | Selenium, JavaScript |
+| [Demo Web Shop Automation](https://github.com/koeffingdaal/Automated-demowebshop) | End-to-end tests for an e-commerce practice site | Selenium, Mocha, Chai, POM |
+| [Dynamic Controls Automation](https://github.com/koeffingdaal/Selenium-Dynamic-Controls-Automation) | Checkbox, text field and explicit wait tests | Selenium, Node.js |
+| [OrangeHRM Automation](https://github.com/koeffingdaal/Automated-OrangeHRM) | Login test automation | JavaScript, POM |
+| [Portfolio Website](https://github.com/koeffingdaal/wasi.github.io) | My responsive personal site | HTML, CSS, JavaScript |
+| [Taste Haven](https://github.com/koeffingdaal/TasteHaven) | Restaurant website | HTML |
 
 ## 📜 Certification
+
 AI Driven SQA: Manual & Automation Testing (Ostad)
 
-## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/wasi-ul-islam-t-491171162/) · [Portfolio](LINK) · your@email.com
+## 📫 Connect
+
+[Portfolio](https://koeffingdaal.github.io/wasi.github.io/) · [LinkedIn](https://www.linkedin.com/in/wasi-ul-islam-t-491171162/)
