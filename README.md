@@ -14,7 +14,7 @@ think like a real user and find where things break.
 </p>
 
 <p align="center">
-  <b>Testing:</b> Manual · Automation · Playwright · Mocha · Chai · POM<br>
+  <b>Testing:</b> Manual · Automation · Playwright · Selenium · Mocha · Chai · POM<br>
   <b>Tools:</b> SQL Server · REST APIs · JIRA · Bugzilla
 </p>
 
