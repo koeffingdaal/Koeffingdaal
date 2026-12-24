@@ -26,8 +26,8 @@ think like a real user and find where things break.
 
 ## 📜 Certification
 
-AI Driven SQA: Manual & Automation Testing (Ostad)
-ANGULAR 20 and ASP.NET Core Web API - Real World Application (Udemy)
+#AI Driven SQA: Manual & Automation Testing (Ostad)
+#ANGULAR 20 and ASP.NET Core Web API - Real World Application (Udemy)
 
 
 ## 📫 Connect
